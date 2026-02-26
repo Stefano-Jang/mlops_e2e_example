@@ -1,0 +1,5 @@
+[ 1313504ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/experiments/runs/7132a13b07244e049b567229c960a537:0
+[ 1895058ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/models/comparison:0
+[ 1905433ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/models/comparison:0
+[ 1930904ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/models/comparison:0
+[ 1951108ms] [ERROR] Failed to load resource: the server responded with a status of 502 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/models/comparison:0

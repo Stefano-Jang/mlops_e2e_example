@@ -1,0 +1,2 @@
+[   95501ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/pipeline/run:0
+[  157417ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://mlops-e2e-dashboard-7474646084324606.aws.databricksapps.com/api/pipeline/run:0

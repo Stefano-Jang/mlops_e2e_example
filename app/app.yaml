@@ -1,0 +1,31 @@
+command:
+  - uvicorn
+  - backend.main:app
+  - --host
+  - 0.0.0.0
+  - --port
+  - 8000
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: DATABRICKS_WAREHOUSE_ID
+  - name: PIPELINE_JOB_NAME
+    value: "[dev stefano_jang] [dev] MLOps E2E Pipeline"
+  - name: MLFLOW_EXPERIMENT_NAME
+    value: /Users/stefano.jang@databricks.com/mlops_e2e_california_housing
+  - name: UC_MODEL_NAME
+    value: mlops_e2e_demo_sjang_catalog.mlops_e2e.california_housing_model
+  - name: UC_CATALOG
+    value: mlops_e2e_demo_sjang_catalog
+  - name: UC_SCHEMA
+    value: mlops_e2e
+  - name: NOTEBOOK_ROOT_PATH
+    value: /Workspace/Users/stefano.jang@databricks.com/.bundle/mlops_e2e_example/dev/files/notebooks
+  - name: MLFLOW_REGISTRY_URI
+    value: databricks-uc
+  - name: MLFLOW_TRACKING_URI
+    value: databricks
+resources:
+  - name: sql-warehouse
+    sql_warehouse:
+      id: 012f672ac9715a7a
+      permission: CAN_USE
